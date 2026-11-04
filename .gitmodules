@@ -1,0 +1,3 @@
+[submodule "member-directory"]
+	path = member-directory
+	url = https://github.com/nagcr/member-directory.git
